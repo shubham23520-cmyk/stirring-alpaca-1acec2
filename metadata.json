@@ -1,0 +1,6 @@
+{
+  "name": "ExamPixel",
+  "description": "Convert, compress, and resize images for government exams, jobs, and social media instantly with modern Gen Z style.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
